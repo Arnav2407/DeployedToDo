@@ -1,6 +1,6 @@
     import { NextResponse } from "next/server";
-    import { db } from "@/db";
-    import { tasks, NewTask } from "@/db/schema";
+    import { db } from "@/src/db";
+    import { tasks, NewTask } from "@/src/db/schema";
     import { desc } from "drizzle-orm";
 
     export async function GET() {

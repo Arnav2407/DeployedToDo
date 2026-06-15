@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Navbar from "@/src/app/components/navbar";
-import { Task } from "@/db/schema";
+import { Task } from "@/src/db/schema";
 
 export default function Home() {
   const [tasks, setTasks] = useState<Task[]>([]);
