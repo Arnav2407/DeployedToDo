@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import Navbar from "@/app/components/navbar";
+import Navbar from "@/src/app/components/navbar";
 import { Task } from "@/db/schema";
 
 export default function Home() {
